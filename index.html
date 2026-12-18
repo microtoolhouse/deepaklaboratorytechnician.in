@@ -112,14 +112,16 @@
           </div>
         </div>
 
-        <!--
-          Portrait slot: currently displays a clean DN monogram fallback so there are no broken images
-          or 404 console errors while assets/deepak.jpg is missing.
-          Once you add assets/deepak.jpg, replace the <span class="portrait-initials"> below with:
-          <img class="portrait-img" src="./assets/deepak.jpg" alt="Portrait of Deepak Nayak" width="120" height="120" decoding="async" />
-        -->
-        <figure class="portrait" aria-label="Portrait initials for Deepak Nayak">
-          <span class="portrait-initials" aria-hidden="true">DN</span>
+        <figure class="portrait">
+          <img
+            class="portrait-img"
+            src="./assets/deepak.jpg"
+            alt="Deepak Nayak at a pathology laboratory workstation beside a binocular microscope and Snibe Maglumi 800 analyzer"
+            width="428"
+            height="343"
+            decoding="async"
+            fetchpriority="high"
+          />
         </figure>
       </div>
     </section>

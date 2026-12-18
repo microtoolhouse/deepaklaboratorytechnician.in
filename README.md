@@ -14,7 +14,7 @@ Single-page static portfolio website for Deepak Nayak, Laboratory Technician in 
 
 | File | Current status | What to do |
 | --- | --- | --- |
-| `assets/deepak.jpg` | Not yet added (shows clean `DN` initials fallback) | Add a square/cropped portrait photo at `assets/deepak.jpg`, then follow the comment inside `<figure class="portrait">` in `index.html` to swap in the `<img>` tag. |
+| `assets/deepak.jpg` | Added (clean cropped frame extracted from uploaded lab video, subtle monochrome tone) | Replace anytime with a newer portrait photo using the exact filename (recommended 5:4 landscape). |
 | `assets/Deepak-Nayak-Resume.pdf` | Placeholder PDF | Replace with Deepak’s final résumé PDF using the exact filename. |
 | `assets/experience-certificate.pdf` | Placeholder PDF | Replace with the scanned Pulse Care Pathology experience certificate PDF using the exact filename. |
 
