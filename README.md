@@ -10,15 +10,16 @@ Single-page static portfolio website for Deepak Nayak, Laboratory Technician in 
 - `assets/favicon.svg` — monogram favicon
 - `assets/fonts/` — self-hosted variable Latin `.woff2` fonts (`Source Serif 4` and `IBM Plex Sans`, zero external requests)
 
-## Placeholders to Replace Before Publishing
+## Assets Included
 
-| File | Current status | What to do |
-| --- | --- | --- |
-| `assets/deepak.jpg` | Added (clean cropped frame extracted from uploaded lab video, subtle monochrome tone) | Replace anytime with a newer portrait photo using the exact filename (recommended 5:4 landscape). |
-| `assets/Deepak-Nayak-Resume.pdf` | Placeholder PDF | Replace with Deepak’s final résumé PDF using the exact filename. |
-| `assets/experience-certificate.pdf` | Placeholder PDF | Replace with the scanned Pulse Care Pathology experience certificate PDF using the exact filename. |
+| File | Description |
+| --- | --- |
+| `assets/deepak.jpg` | Cropped monochrome hero portrait from Deepak’s lab video (beside microscope & Snibe Maglumi 800 analyzer). |
+| `assets/deepak-microscopy.jpg` | Cropped monochrome bench photo of Deepak examining a slide under a microscope. |
+| `assets/Deepak-Nayak-Resume.pdf` | Clean, redesigned single-page ATS-friendly résumé PDF (omits sensitive personal details for public sharing). |
+| `assets/experience-certificate.pdf` | Cleaned scan of the signed Pulse Care Pathology experience certificate (dated 11 Jan 2026). |
 
-Before publishing, also confirm with Deepak whether to add an “open to relocation” note in the hero availability line and contact section (currently omitted).
+Before publishing, confirm with Deepak whether to add an “open to relocation” note in the hero availability line and contact section (currently omitted). Private personal fields (date of birth, father’s name, marital status, gender, and home street address) are intentionally excluded from the public site and downloadable résumé.
 
 ## Local Preview
 
